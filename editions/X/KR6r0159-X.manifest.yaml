@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0159_000-X.yaml, hash: 'sha256:90ee8754029f22867257fcb790b7669c284ea5a3f15a0b0086ffa2ece13a2cd0'}
+  - {seq: 0, filename: KR6r0159_000-X.yaml, hash: 'sha256:245ab45ef265705f60ed423791dc2015d432ae4c57021f66b509d7cc654a368b'}
   - {seq: 1, filename: KR6r0159_001-X.yaml, hash: 'sha256:4bbbad41668e0e8e804dbfee307a22b60dd7916106bb1518f6db69a50c360f24'}
   - {seq: 2, filename: KR6r0159_002-X.yaml, hash: 'sha256:854a1a4c2b4b880fcdc6112b59f296c18c3c9ab96f2999aaa0800c48f11958a8'}
   - {seq: 3, filename: KR6r0159_003-X.yaml, hash: 'sha256:6f85285562b52a112826034492e293c8f4612f97a855c86c3a8f7f80a2e14380'}
   - {seq: 4, filename: KR6r0159_004-X.yaml, hash: 'sha256:58bd96984fd627114896f3db2663adefcdb29ccb01bf9548f7c62bd0aea67d6f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0159_000-X.markers.yaml, hash: 'sha256:3db97fafe6f7060b0bcf66980a69caab24358e05d0c1638e741439fe4700dbbe'}
+  - {seq: 0, role: markers, filename: assets/KR6r0159_000-X.markers.yaml, hash: 'sha256:ae5839e202310725de04cdf6088969290f55729ac530f40af6fd38b82e57fe13'}
   - {seq: 1, role: markers, filename: assets/KR6r0159_001-X.markers.yaml, hash: 'sha256:240c85ef5ee11da70249a48198530759a7b6d964514832517e3ad8ce5b55e99d'}
   - {seq: 2, role: markers, filename: assets/KR6r0159_002-X.markers.yaml, hash: 'sha256:58ac96691397a27848c36c2ae9921223c4d987e07f090e417bfb5c17d3381f86'}
   - {seq: 3, role: markers, filename: assets/KR6r0159_003-X.markers.yaml, hash: 'sha256:258934092bada52ae4ce5cb0e303f0426c89c7f471a32d2626943dde884fab08'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1626-A 敘高僧摘要
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-2
     span:
-    - front
+    - body
     - 323
     - 323
   label: No. 1626-B 敘
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-3
     span:
-    - front
+    - body
     - 679
     - 679
   label: 卷目
@@ -65,7 +65,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-4
     span:
-    - front
+    - body
     - 679
     - 679
   label: 道高僧摘要卷一目
@@ -75,7 +75,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-5
     span:
-    - front
+    - body
     - 1096
     - 1096
   label: 法高僧摘要卷二目
@@ -85,7 +85,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-6
     span:
-    - front
+    - body
     - 1494
     - 1494
   label: 品高僧摘要卷三目
@@ -95,7 +95,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0159_X_000-mulu-7
     span:
-    - front
+    - body
     - 1914
     - 1914
   label: 化高僧摘要卷四目
@@ -1901,4 +1901,4 @@ table_of_contents:
   label: 釋隆琦
   type: mulu
   level: 1
-hash: sha256:5aafda214c0ba8f71034bb354be4824347abf58d50d37681ad151afb32a11a8e
+hash: sha256:31a930c8bdd5c221ce8149bd6d12051a8e0af82ce0202386cdc58fe3f6d5d5ae
